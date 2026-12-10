@@ -1,0 +1,17 @@
+# --- secrets and local environment ---
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+*.log
+
+# --- generated artifacts (recreate with the scripts) ---
+ml/dataset.csv
+ml/model.joblib
+
+# --- local-only files ---
+docs/
+private/
